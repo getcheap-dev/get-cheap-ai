@@ -6,7 +6,7 @@
   "date": "2026-12-14",
   "version": "public-0890b697410a5af20a09cbecfb2d11952b8e8bba3a8427d3803c76b83b2c0378",
   "archive": "https://folkbench.com/data/v1/daily/2026-12-14.json",
-  "readme": "# Get Cheap AI · AI 中转站推荐，按模型选线路\n\n2026-12-14 · [getcheapai.dev](https://getcheapai.dev/)\n\n[模型能力详解](https://getcheapai.dev/models/) · [官方订阅价](https://getcheapai.dev/official-prices/)\n\n[AI API 比价计算器](https://getcheapai.dev/prices/)\n\n| 型号 | 综合推荐 · 可用率 / 稳定性 |\n|---|---|\n| Claude Opus 5.5 | Modelflare · claude-first-topup (97.14% / 94.38%)<br>CheapAI · claude-kiro-特惠 (87.50% / 72.71%)<br>Zashmodel · claude-prime (77.08% / 60.14%) |\n| GPT-6.2 Sol | Modelflare · openai-first-topup (98.33% / 95.80%)<br>智流 FluxLane · GPT-MAX｜满血专线 (100.00% / 84.81%)<br>AiCode · 018 OpenAI 不降智 (100.00% / 84.71%) |\n| GPT-6.1 Sol | Modelflare · openai-first-topup (98.71% / 95.64%)<br>Zashmodel · gpt-prime (91.67% / 69.73%)<br>CheapAI · gpt-跌破底价 (89.58% / 74.48%) |\n| GPT-6.3 Astra | Modelflare · openai-first-topup (98.96% / 96.43%)<br>AiCode · 018 OpenAI 不降智 (100.00% / 84.81%)<br>Tokex · Codex Pro (100.00% / 81.30%) |\n| GPT-6.2 Astra | Modelflare · openai-first-topup (97.16% / 94.54%)<br>AiCode · 018 OpenAI 不降智 (100.00% / 89.26%)<br>智流 FluxLane · GPT-MAX｜满血专线 (100.00% / 75.26%) |\n| Claude Fable 5.1 | Modelflare · claude-first-topup (97.33% / 94.60%)<br>CheapAI · claude-kiro-特惠 (91.67% / 76.31%)<br>Zashmodel · claude-prime (81.25% / 58.66%) |\n| Claude Fable 5.2 | Modelflare · claude-award (98.43% / 96.23%)<br>智流 FluxLane · Claude-Max｜满血旗舰 (100.00% / 84.81%)<br>Fantasy · Claude-官方Key-1 (100.00% / 73.06%) |\n| Claude Sonnet 5.5 | Modelflare · claude-first-topup (98.15% / 94.40%)<br>智流 FluxLane · Claude-Max｜满血旗舰 (100.00% / 84.81%)<br>墨云 API · claude-enterprise (100.00% / 84.07%) |\n| GPT-6.1 Terra | Modelflare · openai-enterprise (100.00% / 97.38%)<br>CheapAI · gpt-跌破底价 (79.17% / 50.47%)<br>AiCode · 018 OpenAI 不降智 (100.00% / 86.56%) |\n| Claude Haiku 5.5 | Modelflare · claude-award (97.62% / 94.67%)<br>智流 FluxLane · Claude-Max｜满血旗舰 (91.67% / 60.67%)<br>open7x · Default (80.00% / —) |\n| Claude Opus 5 | Modelflare · claude-first-topup (97.40% / 94.79%)<br>Zashmodel · claude-prime (79.17% / 60.78%)<br>IKunCode · cc-kiro (94.59% / 65.21%) |\n| GPT-5.6 Terra | Modelflare · openai-first-topup (98.94% / 96.37%)<br>智流 FluxLane · GPT-MAX｜满血专线 (87.50% / 68.57%)<br>wuxiankeneng · 0.09不降质分组 (100.00% / —) |\n| GLM 5.3 | Modelflare · glm-stable (99.49% / 97.14%)<br>CheapAI · 国产模型-全网最低 (93.75% / 80.14%) |\n| Grok 4.6 | Modelflare · grok-award (98.76% / 95.92%)<br>智流 FluxLane · Grok-Heavy｜满血旗舰 (95.83% / 70.14%) |\n| Grok 4.7 | Modelflare · grok-stable (99.29% / 96.39%)<br>智流 FluxLane · Grok-Heavy｜满血旗舰 (89.58% / 63.87%) |\n| Gemini 4 Argon | Modelflare · gemini-stable (100.00% / 97.10%) |\n| Gemini 4 Carbon | Modelflare · gemini-stable (99.44% / 96.83%) |\n| Gemini 4 Hydrogen | Modelflare · gemini-stable (100.00% / 96.99%) |\n| Kimi K3.1 Pro | Modelflare · kimi-stable (99.25% / 96.20%) |\n| Qwen 3.8 Max | Modelflare · qwen-stable (99.22% / 96.23%) |\n\n数据来自 Folkbench。原榜可能含合作档位和运营加分，部分外链含返佣。\n\n[Folkbench](https://github.com/Folkbench/folkbench-data) · [2026-12-14 · JSON](https://folkbench.com/data/v1/daily/2026-12-14.json) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · `public-0890b697410a5af20a09cbecfb2d11952b8e8bba3a8427d3803c76b83b2c0378`\n",
+  "readme": "# Get Cheap AI · AI 中转站推荐，按模型选线路\n\n2026-12-14 · [getcheapai.dev](https://getcheapai.dev/)\n\n[模型能力详解](https://getcheapai.dev/models/) · [官方订阅价](https://getcheapai.dev/official-prices/)\n\n[AI API 比价计算器](https://getcheapai.dev/prices/)\n\n| 型号 | 综合推荐 · 可用率 / 稳定性 |\n|---|---|\n| Claude Opus 5.5 | Modelflare · claude-first-topup (97.14% / 94.38%)<br>CheapAI · claude-kiro-特惠 (87.50% / 72.71%)<br>Zashmodel · claude-prime (77.08% / 60.14%) |\n| GPT-6.2 Sol | Modelflare · openai-first-topup (98.33% / 95.82%)<br>智流 FluxLane · GPT-MAX｜满血专线 (100.00% / 84.81%)<br>AiCode · 018 OpenAI 不降智 (100.00% / 84.71%) |\n| GPT-6.1 Sol | Modelflare · openai-first-topup (98.71% / 95.69%)<br>Zashmodel · gpt-prime (91.67% / 69.73%)<br>CheapAI · gpt-跌破底价 (89.58% / 74.48%) |\n| GPT-6.3 Astra | Modelflare · openai-first-topup (98.96% / 96.45%)<br>AiCode · 018 OpenAI 不降智 (100.00% / 84.81%)<br>Tokex · Codex Pro (100.00% / 81.30%) |\n| GPT-6.2 Astra | Modelflare · openai-first-topup (97.16% / 94.56%)<br>AiCode · 018 OpenAI 不降智 (100.00% / 89.29%)<br>智流 FluxLane · GPT-MAX｜满血专线 (100.00% / 75.26%) |\n| Claude Fable 5.1 | Modelflare · claude-first-topup (97.33% / 94.63%)<br>CheapAI · claude-kiro-特惠 (91.67% / 76.31%)<br>Zashmodel · claude-prime (81.25% / 58.66%) |\n| Claude Fable 5.2 | Modelflare · claude-award (98.43% / 96.20%)<br>智流 FluxLane · Claude-Max｜满血旗舰 (100.00% / 84.81%)<br>Fantasy · Claude-官方Key-1 (100.00% / 73.06%) |\n| Claude Sonnet 5.5 | Modelflare · claude-first-topup (98.15% / 94.41%)<br>智流 FluxLane · Claude-Max｜满血旗舰 (100.00% / 84.81%)<br>墨云 API · claude-enterprise (100.00% / 84.45%) |\n| GPT-6.1 Terra | Modelflare · openai-enterprise (100.00% / 97.38%)<br>CheapAI · gpt-跌破底价 (79.17% / 50.47%)<br>AiCode · 018 OpenAI 不降智 (100.00% / 86.55%) |\n| Claude Haiku 5.5 | Modelflare · claude-award (97.62% / 94.66%)<br>智流 FluxLane · Claude-Max｜满血旗舰 (93.75% / 62.57%)<br>open7x · Default (78.57% / —) |\n| Claude Opus 5 | Modelflare · claude-first-topup (97.40% / 94.77%)<br>Zashmodel · claude-prime (79.17% / 60.78%)<br>IKunCode · cc-kiro (94.74% / 65.51%) |\n| GPT-5.6 Terra | Modelflare · openai-first-topup (98.94% / 96.35%)<br>智流 FluxLane · GPT-MAX｜满血专线 (87.50% / 68.57%)<br>wuxiankeneng · 0.09不降质分组 (100.00% / —) |\n| GLM 5.3 | Modelflare · glm-stable (99.49% / 97.15%)<br>CheapAI · 国产模型-全网最低 (93.75% / 81.08%) |\n| Grok 4.6 | Modelflare · grok-award (98.76% / 95.92%)<br>智流 FluxLane · Grok-Heavy｜满血旗舰 (95.83% / 70.14%) |\n| Grok 4.7 | Modelflare · grok-stable (99.29% / 96.40%)<br>智流 FluxLane · Grok-Heavy｜满血旗舰 (89.58% / 63.87%) |\n| Gemini 4 Argon | Modelflare · gemini-stable (100.00% / 97.11%) |\n| Gemini 4 Carbon | Modelflare · gemini-stable (99.44% / 96.82%) |\n| Gemini 4 Hydrogen | Modelflare · gemini-stable (100.00% / 96.98%) |\n| Kimi K3.1 Pro | Modelflare · kimi-stable (99.25% / 96.18%) |\n| Qwen 3.8 Max | Modelflare · qwen-stable (99.22% / 96.22%) |\n\n数据来自 Folkbench。原榜可能含合作档位和运营加分，部分外链含返佣。\n\n[Folkbench](https://folkbench.com/) · [2026-12-14 · JSON](https://folkbench.com/data/v1/daily/2026-12-14.json) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · `public-0890b697410a5af20a09cbecfb2d11952b8e8bba3a8427d3803c76b83b2c0378`\n",
   "copy": {
     "subscriptions": "官方订阅价",
     "catalog": "模型能力详解",
@@ -112,7 +112,7 @@
     {
       "id": "claude-opus-5-5",
       "name": "Claude Opus 5.5",
-      "generatedAt": "2026-12-14T19:57:51.136Z",
+      "generatedAt": "2026-12-14T20:05:15.770Z",
       "details": "https://getcheapclaude.dev/models/claude-opus-5-5/",
       "rows": [
         {
@@ -143,7 +143,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "delayed",
               "delayed",
@@ -160,7 +159,8 @@
               "ok",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "unknown"
             ],
             "latency": "1.55 s",
             "ratio": 9.9,
@@ -192,7 +192,6 @@
           "list": {
             "initials": "C",
             "windows": [
-              "delayed",
               "down",
               "ok",
               "ok",
@@ -215,7 +214,8 @@
               "ok",
               "ok",
               "ok",
-              "delayed"
+              "delayed",
+              "ok"
             ],
             "latency": "3.13 s",
             "ratio": 3,
@@ -247,7 +247,6 @@
           "list": {
             "initials": "Z",
             "windows": [
-              "delayed",
               "down",
               "ok",
               "ok",
@@ -269,6 +268,7 @@
               "down",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok"
             ],
@@ -295,7 +295,7 @@
             "station_name": "智流 FluxLane",
             "group_name": "Claude-Max｜满血旗舰",
             "availability_bps": 10000,
-            "stability_bps": 8641,
+            "stability_bps": 8645,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -350,7 +350,7 @@
             "station_name": "OAIRoute",
             "group_name": "Claude Official Relay",
             "availability_bps": 10000,
-            "stability_bps": 8580,
+            "stability_bps": 8570,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -405,7 +405,7 @@
             "station_name": "Apiporter",
             "group_name": "Claude_core",
             "availability_bps": 10000,
-            "stability_bps": 8819,
+            "stability_bps": 8809,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -460,7 +460,7 @@
             "station_name": "WindSky",
             "group_name": "Claude Coding",
             "availability_bps": 10000,
-            "stability_bps": 8912,
+            "stability_bps": 8917,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -515,7 +515,7 @@
             "station_name": "OpenLux",
             "group_name": "Claude-Code-1",
             "availability_bps": 10000,
-            "stability_bps": 7908,
+            "stability_bps": 7911,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -528,7 +528,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -545,6 +544,7 @@
               "delayed",
               "delayed",
               "ok",
+              "delayed",
               "delayed"
             ],
             "latency": "11.82 s",
@@ -570,7 +570,7 @@
             "station_name": "API 快连",
             "group_name": "Claude-Max【主推】",
             "availability_bps": 10000,
-            "stability_bps": 8910,
+            "stability_bps": 8899,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -625,7 +625,7 @@
             "station_name": "灵渠AI网关",
             "group_name": "Claude (官方)",
             "availability_bps": 9792,
-            "stability_bps": 8416,
+            "stability_bps": 8422,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -637,8 +637,8 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -679,15 +679,14 @@
             "station_slug": "cheaprouter",
             "station_name": "CheapRouter",
             "group_name": "Claude促销分组",
-            "availability_bps": 9792,
-            "stability_bps": 8497,
-            "sample_size": 48,
+            "availability_bps": 9787,
+            "stability_bps": 8489,
+            "sample_size": 47,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "C",
             "windows": [
-              "ok",
               "ok",
               "ok",
               "ok",
@@ -710,7 +709,8 @@
               "ok",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "unknown"
             ],
             "latency": "4.27 s",
             "ratio": 8.2,
@@ -735,8 +735,8 @@
             "station_name": "墨云 API",
             "group_name": "claude-enterprise",
             "availability_bps": 10000,
-            "stability_bps": 8340,
-            "sample_size": 21,
+            "stability_bps": 8374,
+            "sample_size": 22,
             "latency_p95_ms": null
           },
           "list": {
@@ -754,7 +754,7 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -767,7 +767,7 @@
               "ok",
               "ok"
             ],
-            "latency": "5.24 s",
+            "latency": "4.64 s",
             "ratio": 6,
             "session": "¥3.52",
             "input": "¥1.60",
@@ -777,7 +777,7 @@
         },
         {
           "rank": 13,
-          "availability": "80%",
+          "availability": "78.6%",
           "security": 0,
           "cost": 1.76,
           "price": {
@@ -789,9 +789,9 @@
             "station_slug": "open7x",
             "station_name": "open7x",
             "group_name": "Default",
-            "availability_bps": 8000,
+            "availability_bps": 7857,
             "stability_bps": null,
-            "sample_size": 15,
+            "sample_size": 14,
             "latency_p95_ms": null
           },
           "list": {
@@ -802,11 +802,11 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "down",
               "unknown",
               "unknown",
               "down",
+              "unknown",
               "unknown",
               "unknown",
               "unknown",
@@ -835,7 +835,7 @@
     {
       "id": "gpt-6-2-sol",
       "name": "GPT-6.2 Sol",
-      "generatedAt": "2026-12-14T19:57:54.791Z",
+      "generatedAt": "2026-12-14T20:05:17.263Z",
       "details": "https://getcheapgpt.dev/models/gpt-6-2-sol/",
       "rows": [
         {
@@ -853,7 +853,7 @@
             "station_name": "Modelflare",
             "group_name": "openai-first-topup",
             "availability_bps": 9833,
-            "stability_bps": 9580,
+            "stability_bps": 9582,
             "sample_size": 180,
             "latency_p95_ms": null
           },
@@ -932,8 +932,8 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -1034,8 +1034,8 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -1069,7 +1069,7 @@
             "station_name": "吨吨DunDunToken",
             "group_name": "GPT-不降智",
             "availability_bps": 10000,
-            "stability_bps": 8801,
+            "stability_bps": 8766,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -1101,7 +1101,7 @@
               "ok",
               "ok"
             ],
-            "latency": "3.85 s",
+            "latency": "4.18 s",
             "ratio": null,
             "session": "—",
             "input": "—",
@@ -1124,8 +1124,8 @@
             "station_name": "CheapRouter",
             "group_name": "Codex稳定分组-不降智",
             "availability_bps": 10000,
-            "stability_bps": 8481,
-            "sample_size": 48,
+            "stability_bps": 8471,
+            "sample_size": 47,
             "latency_p95_ms": null
           },
           "list": {
@@ -1150,11 +1150,11 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "unknown"
             ],
             "latency": "4.78 s",
             "ratio": 3,
@@ -1196,7 +1196,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -1205,6 +1204,7 @@
               "ok",
               "delayed",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -1244,7 +1244,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "delayed",
               "ok",
@@ -1256,6 +1255,7 @@
               "ok",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -1285,14 +1285,13 @@
             "station_name": "墨云 API",
             "group_name": "codex",
             "availability_bps": 10000,
-            "stability_bps": 7582,
-            "sample_size": 21,
+            "stability_bps": 7959,
+            "sample_size": 22,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "墨A",
             "windows": [
-              "unknown",
               "unknown",
               "unknown",
               "unknown",
@@ -1315,9 +1314,10 @@
               "delayed",
               "ok",
               "ok",
+              "ok",
               "ok"
             ],
-            "latency": "7.21 s",
+            "latency": "5.39 s",
             "ratio": 2.5,
             "session": "¥0.75",
             "input": "¥0.34",
@@ -1341,13 +1341,12 @@
             "group_name": "Codex-GPT-不降智",
             "availability_bps": 10000,
             "stability_bps": null,
-            "sample_size": 19,
+            "sample_size": 18,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "M",
             "windows": [
-              "ok",
               "ok",
               "delayed",
               "ok",
@@ -1357,6 +1356,7 @@
               "ok",
               "ok",
               "ok",
+              "unknown",
               "unknown",
               "unknown",
               "unknown",
@@ -1392,7 +1392,7 @@
             "group_name": "GPT PRO-【不降智】-027",
             "availability_bps": 10000,
             "stability_bps": null,
-            "sample_size": 9,
+            "sample_size": 10,
             "latency_p95_ms": null
           },
           "list": {
@@ -1416,7 +1416,7 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -1433,7 +1433,7 @@
         },
         {
           "rank": 12,
-          "availability": "83.3%",
+          "availability": "85.7%",
           "security": 0,
           "cost": 0.264,
           "price": {
@@ -1445,9 +1445,9 @@
             "station_slug": "happy-ai",
             "station_name": "快乐小站",
             "group_name": "gpt--特价较稳组",
-            "availability_bps": 8333,
+            "availability_bps": 8571,
             "stability_bps": null,
-            "sample_size": 6,
+            "sample_size": 7,
             "latency_p95_ms": null
           },
           "list": {
@@ -1473,12 +1473,12 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
               "delayed",
+              "ok",
               "ok",
               "ok"
             ],
-            "latency": "2.25 s",
+            "latency": "2.60 s",
             "ratio": 0.9,
             "session": "¥0.26",
             "input": "¥0.12",
@@ -1491,7 +1491,7 @@
     {
       "id": "gpt-6-1-sol",
       "name": "GPT-6.1 Sol",
-      "generatedAt": "2026-12-14T19:57:53.926Z",
+      "generatedAt": "2026-12-14T20:05:16.925Z",
       "details": "https://getcheapgpt.dev/models/gpt-6-1-sol/",
       "rows": [
         {
@@ -1509,25 +1509,13 @@
             "station_name": "Modelflare",
             "group_name": "openai-first-topup",
             "availability_bps": 9871,
-            "stability_bps": 9564,
+            "stability_bps": 9569,
             "sample_size": 155,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "M",
             "windows": [
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
               "delayed",
               "delayed",
               "ok",
@@ -1539,7 +1527,19 @@
               "ok",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "unknown"
             ],
             "latency": "0.86 s",
             "ratio": 1.5,
@@ -1567,7 +1567,6 @@
           "list": {
             "initials": "Z",
             "windows": [
-              "delayed",
               "down",
               "ok",
               "ok",
@@ -1588,6 +1587,7 @@
               "ok",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok"
@@ -1622,7 +1622,6 @@
           "list": {
             "initials": "C",
             "windows": [
-              "delayed",
               "down",
               "ok",
               "ok",
@@ -1640,6 +1639,7 @@
               "ok",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -1686,7 +1686,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -1698,6 +1697,7 @@
               "delayed",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok"
@@ -1797,13 +1797,13 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "delayed",
               "delayed",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -1842,7 +1842,6 @@
           "list": {
             "initials": "A快",
             "windows": [
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -1865,6 +1864,7 @@
               "ok",
               "delayed",
               "delayed",
+              "ok",
               "ok"
             ],
             "latency": "17.34 s",
@@ -1903,7 +1903,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "delayed",
@@ -1918,6 +1917,7 @@
               "ok",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok"
@@ -1959,7 +1959,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -1970,6 +1969,7 @@
               "down",
               "down",
               "down",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -2000,7 +2000,7 @@
             "station_name": "万模中转站",
             "group_name": "GPT 混合号池pro兜底 0.08x",
             "availability_bps": 7292,
-            "stability_bps": 5463,
+            "stability_bps": 5413,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -2011,7 +2011,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "delayed",
               "delayed",
@@ -2030,6 +2029,7 @@
               "ok",
               "delayed",
               "delayed",
+              "ok",
               "ok"
             ],
             "latency": "10.68 s",
@@ -2100,7 +2100,7 @@
     {
       "id": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
-      "generatedAt": "2026-12-14T19:57:54.779Z",
+      "generatedAt": "2026-12-14T20:05:17.385Z",
       "details": "https://getcheapgpt.dev/models/gpt-6-3-astra/",
       "rows": [
         {
@@ -2118,7 +2118,7 @@
             "station_name": "Modelflare",
             "group_name": "openai-first-topup",
             "availability_bps": 9896,
-            "stability_bps": 9643,
+            "stability_bps": 9645,
             "sample_size": 192,
             "latency_p95_ms": null
           },
@@ -2239,8 +2239,8 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -2283,8 +2283,8 @@
             "station_name": "墨云 API",
             "group_name": "codex",
             "availability_bps": 10000,
-            "stability_bps": 8609,
-            "sample_size": 21,
+            "stability_bps": 8655,
+            "sample_size": 22,
             "latency_p95_ms": null
           },
           "list": {
@@ -2302,7 +2302,7 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -2315,7 +2315,7 @@
               "ok",
               "ok"
             ],
-            "latency": "4.80 s",
+            "latency": "4.54 s",
             "ratio": 2.5,
             "session": "¥2.99",
             "input": "¥1.36",
@@ -2325,7 +2325,7 @@
         },
         {
           "rank": 5,
-          "availability": "96.7%",
+          "availability": "96.8%",
           "security": 0,
           "cost": 0.594,
           "price": {
@@ -2337,9 +2337,9 @@
             "station_slug": "milorouter",
             "station_name": "MiloRouter",
             "group_name": "6.3astra超低价",
-            "availability_bps": 9667,
-            "stability_bps": 6825,
-            "sample_size": 30,
+            "availability_bps": 9677,
+            "stability_bps": 6859,
+            "sample_size": 31,
             "latency_p95_ms": null
           },
           "list": {
@@ -2353,7 +2353,6 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
               "ok",
               "ok",
               "delayed",
@@ -2365,6 +2364,7 @@
               "delayed",
               "delayed",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -2380,7 +2380,7 @@
         },
         {
           "rank": 6,
-          "availability": "93.8%",
+          "availability": "91.7%",
           "security": 0,
           "cost": 2.64,
           "price": {
@@ -2392,15 +2392,14 @@
             "station_slug": "soulrouter",
             "station_name": "SoulRouter",
             "group_name": "GPT特惠分组",
-            "availability_bps": 9375,
-            "stability_bps": 6568,
+            "availability_bps": 9167,
+            "stability_bps": 6378,
             "sample_size": 48,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "S",
             "windows": [
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -2423,7 +2422,8 @@
               "delayed",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "down"
             ],
             "latency": "15.75 s",
             "ratio": 2.2,
@@ -2461,7 +2461,6 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
               "ok",
               "ok",
               "ok",
@@ -2478,7 +2477,8 @@
               "ok",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "unknown"
             ],
             "latency": "13.08 s",
             "ratio": 3,
@@ -2504,7 +2504,7 @@
             "group_name": "企业组（不降智缓存95左右｜免费Fast）",
             "availability_bps": 10000,
             "stability_bps": null,
-            "sample_size": 7,
+            "sample_size": 8,
             "latency_p95_ms": null
           },
           "list": {
@@ -2529,7 +2529,7 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -2548,7 +2548,7 @@
     {
       "id": "gpt-6-2-astra",
       "name": "GPT-6.2 Astra",
-      "generatedAt": "2026-12-14T19:57:53.940Z",
+      "generatedAt": "2026-12-14T20:05:16.861Z",
       "details": "https://getcheapgpt.dev/models/gpt-6-2-astra/",
       "rows": [
         {
@@ -2566,7 +2566,7 @@
             "station_name": "Modelflare",
             "group_name": "openai-first-topup",
             "availability_bps": 9716,
-            "stability_bps": 9454,
+            "stability_bps": 9456,
             "sample_size": 176,
             "latency_p95_ms": null
           },
@@ -2621,7 +2621,7 @@
             "station_name": "AiCode",
             "group_name": "018 OpenAI 不降智",
             "availability_bps": 10000,
-            "stability_bps": 8926,
+            "stability_bps": 8929,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -2687,7 +2687,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "delayed",
               "ok",
@@ -2702,6 +2701,7 @@
               "delayed",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -2748,7 +2748,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "delayed",
               "ok",
@@ -2760,6 +2759,7 @@
               "delayed",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok"
             ],
@@ -2786,7 +2786,7 @@
             "station_name": "WoofAPI",
             "group_name": "GPT-不降智",
             "availability_bps": 9574,
-            "stability_bps": 8302,
+            "stability_bps": 8301,
             "sample_size": 47,
             "latency_p95_ms": null
           },
@@ -2802,7 +2802,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -2814,6 +2813,7 @@
               "ok",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok"
@@ -2841,8 +2841,8 @@
             "station_name": "墨云 API",
             "group_name": "codex",
             "availability_bps": 10000,
-            "stability_bps": 8588,
-            "sample_size": 21,
+            "stability_bps": 8603,
+            "sample_size": 22,
             "latency_p95_ms": null
           },
           "list": {
@@ -2860,7 +2860,7 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -2873,7 +2873,7 @@
               "ok",
               "ok"
             ],
-            "latency": "4.64 s",
+            "latency": "4.45 s",
             "ratio": 2.5,
             "session": "¥2.99",
             "input": "¥1.36",
@@ -2897,7 +2897,7 @@
             "group_name": "Codex稳定分组-不降智",
             "availability_bps": 10000,
             "stability_bps": null,
-            "sample_size": 15,
+            "sample_size": 14,
             "latency_p95_ms": null
           },
           "list": {
@@ -2910,7 +2910,7 @@
               "ok",
               "ok",
               "ok",
-              "ok",
+              "unknown",
               "unknown",
               "unknown",
               "unknown",
@@ -2941,7 +2941,7 @@
     {
       "id": "claude-fable-5-1",
       "name": "Claude Fable 5.1",
-      "generatedAt": "2026-12-14T19:57:50.611Z",
+      "generatedAt": "2026-12-14T20:05:15.174Z",
       "details": "https://getcheapclaude.dev/models/claude-fable-5-1/",
       "rows": [
         {
@@ -2959,7 +2959,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-first-topup",
             "availability_bps": 9733,
-            "stability_bps": 9460,
+            "stability_bps": 9463,
             "sample_size": 150,
             "latency_p95_ms": null
           },
@@ -2989,7 +2989,7 @@
               "ok",
               "ok",
               "ok",
-              "ok"
+              "unknown"
             ],
             "latency": "1.34 s",
             "ratio": 9.9,
@@ -3021,7 +3021,6 @@
           "list": {
             "initials": "C",
             "windows": [
-              "delayed",
               "down",
               "ok",
               "ok",
@@ -3043,6 +3042,7 @@
               "ok",
               "delayed",
               "delayed",
+              "ok",
               "ok",
               "ok"
             ],
@@ -3076,7 +3076,6 @@
           "list": {
             "initials": "Z",
             "windows": [
-              "delayed",
               "down",
               "ok",
               "ok",
@@ -3098,6 +3097,7 @@
               "down",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok"
             ],
@@ -3141,8 +3141,8 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -3179,7 +3179,7 @@
             "station_name": "Cloudbridge",
             "group_name": "Claude-core",
             "availability_bps": 10000,
-            "stability_bps": 8909,
+            "stability_bps": 8895,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -3234,7 +3234,7 @@
             "station_name": "破晓",
             "group_name": "Claude max 满血",
             "availability_bps": 9787,
-            "stability_bps": 8475,
+            "stability_bps": 8467,
             "sample_size": 47,
             "latency_p95_ms": null
           },
@@ -3251,8 +3251,8 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -3279,7 +3279,7 @@
     {
       "id": "claude-fable-5-2",
       "name": "Claude Fable 5.2",
-      "generatedAt": "2026-12-14T19:57:50.642Z",
+      "generatedAt": "2026-12-14T20:05:15.127Z",
       "details": "https://getcheapclaude.dev/models/claude-fable-5-2/",
       "rows": [
         {
@@ -3297,7 +3297,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-award",
             "availability_bps": 9843,
-            "stability_bps": 9623,
+            "stability_bps": 9620,
             "sample_size": 191,
             "latency_p95_ms": null
           },
@@ -3329,7 +3329,7 @@
               "ok",
               "ok"
             ],
-            "latency": "1.44 s",
+            "latency": "1.45 s",
             "ratio": 24.7,
             "session": "¥29.2",
             "input": "¥13.28",
@@ -3368,13 +3368,13 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
               "ok",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -3424,7 +3424,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "delayed",
@@ -3434,6 +3433,7 @@
               "ok",
               "delayed",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -3462,8 +3462,8 @@
             "station_name": "墨云 API",
             "group_name": "claude-enterprise",
             "availability_bps": 10000,
-            "stability_bps": 8401,
-            "sample_size": 21,
+            "stability_bps": 8443,
+            "sample_size": 22,
             "latency_p95_ms": null
           },
           "list": {
@@ -3481,7 +3481,7 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -3494,7 +3494,7 @@
               "ok",
               "ok"
             ],
-            "latency": "4.77 s",
+            "latency": "4.33 s",
             "ratio": 6,
             "session": "¥7.04",
             "input": "¥3.20",
@@ -3526,7 +3526,6 @@
             "windows": [
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -3547,6 +3546,7 @@
               "ok",
               "delayed",
               "ok",
+              "ok",
               "ok"
             ],
             "latency": "9.12 s",
@@ -3562,7 +3562,7 @@
     {
       "id": "claude-sonnet-5-5",
       "name": "Claude Sonnet 5.5",
-      "generatedAt": "2026-12-14T19:57:52.698Z",
+      "generatedAt": "2026-12-14T20:05:15.765Z",
       "details": "https://getcheapclaude.dev/models/claude-sonnet-5-5/",
       "rows": [
         {
@@ -3580,7 +3580,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-first-topup",
             "availability_bps": 9815,
-            "stability_bps": 9440,
+            "stability_bps": 9441,
             "sample_size": 108,
             "latency_p95_ms": null
           },
@@ -3591,6 +3591,13 @@
               "ok",
               "ok",
               "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
               "delayed",
               "delayed",
               "ok",
@@ -3603,14 +3610,7 @@
               "ok",
               "ok",
               "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok"
+              "unknown"
             ],
             "latency": "0.91 s",
             "ratio": 9.9,
@@ -3651,7 +3651,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -3659,6 +3658,7 @@
               "ok",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -3667,7 +3667,7 @@
               "ok",
               "ok"
             ],
-            "latency": "4.86 s",
+            "latency": "5.65 s",
             "ratio": 17.9,
             "session": "¥5.28",
             "input": "¥2.40",
@@ -3690,8 +3690,8 @@
             "station_name": "墨云 API",
             "group_name": "claude-enterprise",
             "availability_bps": 10000,
-            "stability_bps": 8407,
-            "sample_size": 21,
+            "stability_bps": 8445,
+            "sample_size": 22,
             "latency_p95_ms": null
           },
           "list": {
@@ -3709,7 +3709,7 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -3722,7 +3722,7 @@
               "ok",
               "ok"
             ],
-            "latency": "4.32 s",
+            "latency": "4.10 s",
             "ratio": 6,
             "session": "¥1.76",
             "input": "¥0.80",
@@ -3746,7 +3746,7 @@
             "group_name": "CC-MAX",
             "availability_bps": 10000,
             "stability_bps": null,
-            "sample_size": 7,
+            "sample_size": 6,
             "latency_p95_ms": null
           },
           "list": {
@@ -3755,7 +3755,7 @@
               "ok",
               "ok",
               "ok",
-              "ok",
+              "unknown",
               "unknown",
               "unknown",
               "unknown",
@@ -3777,7 +3777,7 @@
               "unknown",
               "unknown"
             ],
-            "latency": "3.01 s",
+            "latency": "2.94 s",
             "ratio": 20.9,
             "session": "¥6.16",
             "input": "¥2.80",
@@ -3787,7 +3787,7 @@
         },
         {
           "rank": 5,
-          "availability": "80%",
+          "availability": "78.6%",
           "security": 0,
           "cost": 0.88,
           "price": {
@@ -3799,9 +3799,9 @@
             "station_slug": "open7x",
             "station_name": "open7x",
             "group_name": "Default",
-            "availability_bps": 8000,
+            "availability_bps": 7857,
             "stability_bps": null,
-            "sample_size": 15,
+            "sample_size": 14,
             "latency_p95_ms": null
           },
           "list": {
@@ -3812,11 +3812,11 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "down",
               "unknown",
               "unknown",
               "down",
+              "unknown",
               "unknown",
               "unknown",
               "unknown",
@@ -3845,7 +3845,7 @@
     {
       "id": "gpt-6-1-terra",
       "name": "GPT-6.1 Terra",
-      "generatedAt": "2026-12-14T19:57:53.879Z",
+      "generatedAt": "2026-12-14T20:05:16.913Z",
       "details": "https://getcheapgpt.dev/models/gpt-6-1-terra/",
       "rows": [
         {
@@ -3893,7 +3893,7 @@
               "ok",
               "ok",
               "ok",
-              "ok"
+              "unknown"
             ],
             "latency": "1.47 s",
             "ratio": 49.5,
@@ -3925,7 +3925,6 @@
           "list": {
             "initials": "C",
             "windows": [
-              "delayed",
               "down",
               "ok",
               "ok",
@@ -3948,6 +3947,7 @@
               "delayed",
               "delayed",
               "delayed",
+              "ok",
               "ok"
             ],
             "latency": "26.60 s",
@@ -3973,7 +3973,7 @@
             "station_name": "AiCode",
             "group_name": "018 OpenAI 不降智",
             "availability_bps": 10000,
-            "stability_bps": 8656,
+            "stability_bps": 8655,
             "sample_size": 47,
             "latency_p95_ms": null
           },
@@ -4042,7 +4042,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "delayed",
               "delayed",
@@ -4053,6 +4052,7 @@
               "ok",
               "delayed",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -4082,9 +4082,9 @@
             "station_slug": "cda",
             "station_name": "CDA",
             "group_name": "CDA GPT Lite V1",
-            "availability_bps": 9792,
-            "stability_bps": 8257,
-            "sample_size": 48,
+            "availability_bps": 9787,
+            "stability_bps": 8248,
+            "sample_size": 47,
             "latency_p95_ms": null
           },
           "list": {
@@ -4109,11 +4109,11 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "unknown"
             ],
             "latency": "7.08 s",
             "ratio": 100,
@@ -4128,7 +4128,7 @@
     {
       "id": "claude-haiku-5-5",
       "name": "Claude Haiku 5.5",
-      "generatedAt": "2026-12-14T19:57:50.703Z",
+      "generatedAt": "2026-12-14T20:05:15.112Z",
       "details": "https://getcheapclaude.dev/models/claude-haiku-5-5/",
       "rows": [
         {
@@ -4146,7 +4146,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-award",
             "availability_bps": 9762,
-            "stability_bps": 9467,
+            "stability_bps": 9466,
             "sample_size": 126,
             "latency_p95_ms": null
           },
@@ -4156,6 +4156,11 @@
               "ok",
               "ok",
               "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
               "delayed",
               "delayed",
               "delayed",
@@ -4171,12 +4176,7 @@
               "ok",
               "ok",
               "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok"
+              "unknown"
             ],
             "latency": "1.77 s",
             "ratio": 24.7,
@@ -4188,7 +4188,7 @@
         },
         {
           "rank": 2,
-          "availability": "91.7%",
+          "availability": "93.8%",
           "security": 2,
           "cost": 0.264,
           "price": {
@@ -4200,8 +4200,8 @@
             "station_slug": "fluxlane",
             "station_name": "智流 FluxLane",
             "group_name": "Claude-Max｜满血旗舰",
-            "availability_bps": 9167,
-            "stability_bps": 6067,
+            "availability_bps": 9375,
+            "stability_bps": 6257,
             "sample_size": 48,
             "latency_p95_ms": null
           },
@@ -4212,7 +4212,6 @@
               "delayed",
               "delayed",
               "delayed",
-              "delayed",
               "ok",
               "ok",
               "ok",
@@ -4225,6 +4224,7 @@
               "ok",
               "delayed",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -4243,7 +4243,7 @@
         },
         {
           "rank": 3,
-          "availability": "80%",
+          "availability": "78.6%",
           "security": 0,
           "cost": 0.044,
           "price": {
@@ -4255,9 +4255,9 @@
             "station_slug": "open7x",
             "station_name": "open7x",
             "group_name": "Default",
-            "availability_bps": 8000,
+            "availability_bps": 7857,
             "stability_bps": null,
-            "sample_size": 15,
+            "sample_size": 14,
             "latency_p95_ms": null
           },
           "list": {
@@ -4268,11 +4268,11 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "down",
               "unknown",
               "unknown",
               "down",
+              "unknown",
               "unknown",
               "unknown",
               "unknown",
@@ -4288,7 +4288,7 @@
               "unknown",
               "unknown"
             ],
-            "latency": "1.22 s",
+            "latency": "1.19 s",
             "ratio": 20,
             "session": "¥0.30",
             "input": "¥0.13",
@@ -4301,7 +4301,7 @@
     {
       "id": "claude-opus-5",
       "name": "Claude Opus 5",
-      "generatedAt": "2026-12-14T19:57:52.732Z",
+      "generatedAt": "2026-12-14T20:05:15.723Z",
       "details": "https://getcheapclaude.dev/models/claude-opus-5/",
       "rows": [
         {
@@ -4319,7 +4319,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-first-topup",
             "availability_bps": 9740,
-            "stability_bps": 9479,
+            "stability_bps": 9477,
             "sample_size": 192,
             "latency_p95_ms": null
           },
@@ -4381,7 +4381,6 @@
           "list": {
             "initials": "Z",
             "windows": [
-              "delayed",
               "down",
               "ok",
               "ok",
@@ -4403,6 +4402,7 @@
               "down",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok"
             ],
@@ -4416,7 +4416,7 @@
         },
         {
           "rank": 3,
-          "availability": "94.6%",
+          "availability": "94.7%",
           "security": 0,
           "cost": 11,
           "price": {
@@ -4428,16 +4428,15 @@
             "station_slug": "ikuncode",
             "station_name": "IKunCode",
             "group_name": "cc-kiro",
-            "availability_bps": 9459,
-            "stability_bps": 6521,
-            "sample_size": 37,
+            "availability_bps": 9474,
+            "stability_bps": 6551,
+            "sample_size": 38,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "I",
             "windows": [
               "unknown",
-              "unknown",
               "down",
               "down",
               "unknown",
@@ -4459,7 +4458,8 @@
               "delayed",
               "ok",
               "ok",
-              "delayed"
+              "delayed",
+              "ok"
             ],
             "latency": "15.72 s",
             "ratio": 14.9,
@@ -4474,7 +4474,7 @@
     {
       "id": "gpt-5-6-terra",
       "name": "GPT-5.6 Terra",
-      "generatedAt": "2026-12-14T19:57:53.587Z",
+      "generatedAt": "2026-12-14T20:05:16.505Z",
       "details": "https://getcheapgpt.dev/models/gpt-5-6-terra/",
       "rows": [
         {
@@ -4492,7 +4492,7 @@
             "station_name": "Modelflare",
             "group_name": "openai-first-topup",
             "availability_bps": 9894,
-            "stability_bps": 9637,
+            "stability_bps": 9635,
             "sample_size": 188,
             "latency_p95_ms": null
           },
@@ -4557,7 +4557,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "delayed",
               "delayed",
@@ -4573,6 +4572,7 @@
               "ok",
               "ok",
               "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -4603,7 +4603,7 @@
             "group_name": "0.09不降质分组",
             "availability_bps": 10000,
             "stability_bps": null,
-            "sample_size": 7,
+            "sample_size": 8,
             "latency_p95_ms": null
           },
           "list": {
@@ -4626,11 +4626,11 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
               "ok",
               "ok",
               "unknown",
               "unknown",
+              "ok",
               "ok",
               "ok"
             ],
@@ -4647,7 +4647,7 @@
     {
       "id": "glm-5-3",
       "name": "GLM 5.3",
-      "generatedAt": "2026-12-14T19:57:53.652Z",
+      "generatedAt": "2026-12-14T20:05:16.572Z",
       "details": null,
       "rows": [
         {
@@ -4665,7 +4665,7 @@
             "station_name": "Modelflare",
             "group_name": "glm-stable",
             "availability_bps": 9949,
-            "stability_bps": 9714,
+            "stability_bps": 9715,
             "sample_size": 195,
             "latency_p95_ms": null
           },
@@ -4720,15 +4720,15 @@
             "station_name": "CheapAI",
             "group_name": "国产模型-全网最低",
             "availability_bps": 9375,
-            "stability_bps": 8014,
+            "stability_bps": 8108,
             "sample_size": 48,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "C",
             "windows": [
-              "delayed",
               "down",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -4765,7 +4765,7 @@
     {
       "id": "grok-4-6",
       "name": "Grok 4.6",
-      "generatedAt": "2026-12-14T19:57:54.781Z",
+      "generatedAt": "2026-12-14T20:05:17.308Z",
       "details": null,
       "rows": [
         {
@@ -4813,7 +4813,7 @@
               "ok",
               "ok",
               "ok",
-              "ok"
+              "unknown"
             ],
             "latency": "1.14 s",
             "ratio": 1,
@@ -4845,7 +4845,6 @@
           "list": {
             "initials": "智F",
             "windows": [
-              "delayed",
               "ok",
               "ok",
               "ok",
@@ -4868,9 +4867,10 @@
               "ok",
               "delayed",
               "delayed",
-              "ok"
+              "ok",
+              "delayed"
             ],
-            "latency": "10.94 s",
+            "latency": "8.93 s",
             "ratio": 7.4,
             "session": "¥2.12",
             "input": "¥1",
@@ -4883,7 +4883,7 @@
     {
       "id": "grok-4-7",
       "name": "Grok 4.7",
-      "generatedAt": "2026-12-14T19:57:55.111Z",
+      "generatedAt": "2026-12-14T20:05:18.820Z",
       "details": null,
       "rows": [
         {
@@ -4901,7 +4901,7 @@
             "station_name": "Modelflare",
             "group_name": "grok-stable",
             "availability_bps": 9929,
-            "stability_bps": 9639,
+            "stability_bps": 9640,
             "sample_size": 140,
             "latency_p95_ms": null
           },
@@ -4922,16 +4922,16 @@
               "ok",
               "ok",
               "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "unknown"
             ],
             "latency": "1.17 s",
             "ratio": 10.9,
@@ -4968,7 +4968,6 @@
               "ok",
               "ok",
               "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -4986,7 +4985,8 @@
               "ok",
               "ok",
               "ok",
-              "delayed"
+              "delayed",
+              "ok"
             ],
             "latency": "8.32 s",
             "ratio": 7.4,
@@ -5001,7 +5001,7 @@
     {
       "id": "gemini-4-argon",
       "name": "Gemini 4 Argon",
-      "generatedAt": "2026-12-14T19:57:53.329Z",
+      "generatedAt": "2026-12-14T20:05:16.245Z",
       "details": null,
       "rows": [
         {
@@ -5019,7 +5019,7 @@
             "station_name": "Modelflare",
             "group_name": "gemini-stable",
             "availability_bps": 10000,
-            "stability_bps": 9710,
+            "stability_bps": 9711,
             "sample_size": 138,
             "latency_p95_ms": null
           },
@@ -5049,7 +5049,7 @@
               "ok",
               "ok",
               "ok",
-              "ok"
+              "unknown"
             ],
             "latency": "1.03 s",
             "ratio": 14.8,
@@ -5064,7 +5064,7 @@
     {
       "id": "gemini-4-carbon",
       "name": "Gemini 4 Carbon",
-      "generatedAt": "2026-12-14T19:57:53.217Z",
+      "generatedAt": "2026-12-14T20:05:16.199Z",
       "details": null,
       "rows": [
         {
@@ -5082,7 +5082,7 @@
             "station_name": "Modelflare",
             "group_name": "gemini-stable",
             "availability_bps": 9944,
-            "stability_bps": 9683,
+            "stability_bps": 9682,
             "sample_size": 180,
             "latency_p95_ms": null
           },
@@ -5127,7 +5127,7 @@
     {
       "id": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen",
-      "generatedAt": "2026-12-14T19:57:53.226Z",
+      "generatedAt": "2026-12-14T20:05:16.250Z",
       "details": null,
       "rows": [
         {
@@ -5145,7 +5145,7 @@
             "station_name": "Modelflare",
             "group_name": "gemini-stable",
             "availability_bps": 10000,
-            "stability_bps": 9699,
+            "stability_bps": 9698,
             "sample_size": 104,
             "latency_p95_ms": null
           },
@@ -5175,9 +5175,9 @@
               "ok",
               "ok",
               "ok",
-              "ok"
+              "unknown"
             ],
-            "latency": "1.34 s",
+            "latency": "1.32 s",
             "ratio": 14.8,
             "session": "¥3.29",
             "input": "¥1.49",
@@ -5190,7 +5190,7 @@
     {
       "id": "kimi-k3-1-pro",
       "name": "Kimi K3.1 Pro",
-      "generatedAt": "2026-12-14T19:57:55.137Z",
+      "generatedAt": "2026-12-14T20:05:19.021Z",
       "details": null,
       "rows": [
         {
@@ -5208,7 +5208,7 @@
             "station_name": "Modelflare",
             "group_name": "kimi-stable",
             "availability_bps": 9925,
-            "stability_bps": 9620,
+            "stability_bps": 9618,
             "sample_size": 133,
             "latency_p95_ms": null
           },
@@ -5225,20 +5225,20 @@
               "ok",
               "ok",
               "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
               "ok",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "unknown"
             ],
             "latency": "1.20 s",
             "ratio": 62.9,
@@ -5253,7 +5253,7 @@
     {
       "id": "qwen3-8-max",
       "name": "Qwen 3.8 Max",
-      "generatedAt": "2026-12-14T19:57:55.113Z",
+      "generatedAt": "2026-12-14T20:05:18.926Z",
       "details": null,
       "rows": [
         {
@@ -5271,7 +5271,7 @@
             "station_name": "Modelflare",
             "group_name": "qwen-stable",
             "availability_bps": 9922,
-            "stability_bps": 9623,
+            "stability_bps": 9622,
             "sample_size": 129,
             "latency_p95_ms": null
           },
@@ -5283,25 +5283,25 @@
               "ok",
               "ok",
               "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "unknown"
             ],
             "latency": "1.04 s",
             "ratio": 71.5,
