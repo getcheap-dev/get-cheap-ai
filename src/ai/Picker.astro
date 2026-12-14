@@ -1,0 +1,85 @@
+---
+import type { RelaySitesCopy } from '../site'
+import { boards, pct } from '../data'
+import { amount, session } from '../money'
+import type { SupportedLocale } from '../site'
+import { visit } from '../site'
+import { recommendations } from './selection'
+interface Props { t: RelaySitesCopy; locale: SupportedLocale }
+const { t, locale } = Astro.props
+const usage = `${t.quotes} · ${session.input.toLocaleString(locale)} / ${session.output.toLocaleString(locale)} Token`
+---
+<section class="secondary">
+  <h2>{t.aiHeading}</h2>
+  <div class="shortlist" aria-live="polite">
+    {boards.map(board =>
+      <section data-extra={board.id}>
+        <h3>{board.name}</h3>
+        <div class="priorities" role="group" aria-label={t.preference} hidden>
+          {recommendations(board).map((choice, i) =>
+            <button type="button" data-priority={choice.by} aria-pressed={i===0 ? 'true':'false'}
+              data-list={JSON.stringify(choice.rows.map(entry => board.rows.indexOf(entry)))}>
+              {t[choice.by]}{choice.currency && ' · ' + choice.currency}
+            </button>)}
+        </div>
+        <div class="results">
+          {board.rows.map(({ row, price, cost, security }, index) =>
+            <article hidden={index >= 3}>
+              <div class="identity">
+                <span class="monogram" aria-hidden="true">{Array.from(row.station_name)[0]}</span>
+                <div><h3>{row.station_name}</h3><span class="group">{row.group_name}</span></div>
+              </div>
+              <dl>
+                <div><dt>{t.availability}</dt><dd>{pct(row.availability_bps)}</dd></div>
+                <div><dt>{t.stability}</dt><dd>{pct(row.stability_bps)}</dd></div>
+                <div><dt>{t.samples}</dt><dd>{row.sample_size}</dd></div>
+                <div><dt>{t.security}</dt><dd>{security === null ? '—' : security + ' / 4'}</dd></div>
+                {row.latency_p95_ms !== null && <div><dt>P95 · ms</dt><dd>{row.latency_p95_ms}</dd></div>}
+              </dl>
+              <div class="cost">
+                <span>{t.estimate}</span>
+                <strong>{cost !== null && price ? price.currency + ' ' + amount(cost, locale) : '—'}</strong>
+                <small>{usage}</small>
+              </div>
+              <a href={visit(row.station_slug)} data-action="pick_out" target="_blank" rel="sponsored noopener noreferrer">{t.visit}<span aria-hidden="true">↗</span></a>
+            </article>)}
+        </div>
+      </section>)}
+  </div>
+</section>
+<style>
+  .priorities { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  button { border: none; border-radius: 30px; padding: 10px 17px; font-size: 14px; background: transparent; }
+  button:hover { background: #f0e6d8; }
+  button[aria-pressed=true] { background: var(--ink); color: white; }
+  .results { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,290px),1fr)); gap: 18px; justify-content: center; }
+  article {
+    display: flex; flex-direction: column; padding: 24px; background: var(--surface); border: 1px solid var(--line);
+    border-radius: 22px; box-shadow: 0 3px 0 #a8793812; min-width: 0; max-width: 530px; width: 100%; margin: auto;
+    align-self: stretch; margin-block: 0; overflow-wrap: anywhere;
+  }
+  article:first-child { border-color: #f28a62; box-shadow: 0 3px 0 #ff825a; }
+  .identity { display: flex; align-items: center; gap: 13px; }
+  .monogram { display: grid; place-items: center; font-size: 21px; border-radius: 50%; width: 46px; height: 46px; background: #ffe2cd; color: #962e07; flex-shrink: 0; }
+  article:nth-child(2) .monogram { background: #e5edce; color: #43542e; }
+  article:nth-child(3) .monogram { background: #e9e5fc; color: #554b95; }
+  h3 { font-size: 21px; letter-spacing: -.02em; }
+  .group,small { font-size: 12px; color: var(--muted); display: block; margin-top: 4px; }
+  dl { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 15px; padding-block: 22px; margin-top: 20px; border-top: 1px dashed var(--line); }
+  dt,.cost span { font-size: 13px; color: var(--muted); }
+  dd { margin-top: 5px; font-size: 20px; }
+  .cost { margin-top: auto; padding: 15px 0 20px; border-top: 1px dashed var(--line); }
+  strong { display: block; font-size: 25px; letter-spacing: -.03em; margin-top: 4px; }
+  article a { border-radius: 12px; display: flex; justify-content: space-between; align-items: center; padding: 12px 18px; background: #f5efe8; font-weight: 500; }
+  article a span { font-size: 21px; }
+  article:first-child a { background: #ff7647; color: #2b170f; }
+  article a:hover,article:first-child a:hover { background: var(--ink); color: white; }
+  @media (max-width: 800px) {
+    .results { grid-template-columns: 1fr; }
+    .priorities { gap: 4px; margin-bottom: 18px; }
+    button { padding: 9px 11px; }
+    article { padding: 19px; }
+    dl { margin-top: 14px; padding-block: 16px; gap: 12px; }
+    .cost { padding-block: 12px; }
+  }
+</style>
