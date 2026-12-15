@@ -1,5 +1,6 @@
 ---
 import type { RelaySitesCopy } from '../site'
+import Probe from '../Probe.astro'
 import { boards, pct } from '../data'
 import { amount, session } from '../money'
 import type { SupportedLocale } from '../site'
@@ -31,7 +32,7 @@ const usage = `${t.quotes} · ${session.input.toLocaleString(locale)} / ${sessio
               </div>
               <dl>
                 <div><dt>{t.availability}</dt><dd>{pct(row.availability_bps)}</dd></div>
-                <div><dt>{t.probeRate}</dt><dd>{probe ? (probe.agree*100/probe.total).toFixed(1)+'% · '+probe.agree+'/'+probe.total : t.untested}</dd></div>
+                <div><dt>{t.probeRate}</dt><dd><Probe t={t} probe={probe}/></dd></div>
                 <div><dt>{t.stability}</dt><dd>{pct(row.stability_bps)}</dd></div>
                 <div><dt>{t.samples}</dt><dd>{row.sample_size}</dd></div>
                 <div><dt>{t.security}</dt><dd>{security === null ? '—' : security + ' / 4'}</dd></div>
