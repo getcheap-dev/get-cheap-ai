@@ -23,7 +23,7 @@ const usage = `${t.quotes} · ${session.input.toLocaleString(locale)} / ${sessio
             </button>)}
         </div>
         <div class="results">
-          {board.rows.map(({ row, price, cost, security }, index) =>
+          {board.rows.map(({ row, price, cost, security, probe }, index) =>
             <article hidden={index >= 3}>
               <div class="identity">
                 <span class="monogram" aria-hidden="true">{Array.from(row.station_name)[0]}</span>
@@ -31,6 +31,7 @@ const usage = `${t.quotes} · ${session.input.toLocaleString(locale)} / ${sessio
               </div>
               <dl>
                 <div><dt>{t.availability}</dt><dd>{pct(row.availability_bps)}</dd></div>
+                <div><dt>{t.probeRate}</dt><dd>{probe ? (probe.agree*100/probe.total).toFixed(1)+'% · '+probe.agree+'/'+probe.total : t.untested}</dd></div>
                 <div><dt>{t.stability}</dt><dd>{pct(row.stability_bps)}</dd></div>
                 <div><dt>{t.samples}</dt><dd>{row.sample_size}</dd></div>
                 <div><dt>{t.security}</dt><dd>{security === null ? '—' : security + ' / 4'}</dd></div>
